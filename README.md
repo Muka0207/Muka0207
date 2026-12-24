@@ -91,7 +91,6 @@ Avaliação completa de segurança em instituição de ensino público: inventá
 | ✅ Concluído | Hacking Ético (Cisco) |
 | ✅ Em andamento | CyberOps Associate (Cisco) |
 | 🔄 Em andamento | CCST Cybersecurity · Network Security (Cisco) |
-| 🔄 Em andamento | AWS Academy Cloud Foundations |
 
 ---
 
